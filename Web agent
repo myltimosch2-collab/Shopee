@@ -1,0 +1,15 @@
+ЗАДАЧИ Cursor web agent: 
+
+Задача 1: @Cursor [repo=shopee-automation] 
+Создать модуль подключения к MCP Playwright серверу:
+- Настроить клиент для github.com/executeautomation/mcp-playwright
+- Реализовать базовую аутентификацию в Shopee
+- Добавить error handling и retry логику
+- Создать тесты для проверки подключения
+
+Задача 2: @Cursor [repo=shopee-automation]
+Разработать парсер данных Shopee:
+- Извлечение показателей рекламы со страницы /datacenter/overview
+- Парсинг данных рекламных кампаний
+- Структурирование данных в JSON формат
+- Добавить валидацию извлеченных данных
